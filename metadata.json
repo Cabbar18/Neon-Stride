@@ -1,0 +1,6 @@
+{
+  "name": "Neon Stride",
+  "description": "A fast-paced 2D cyberpunk action platformer with tight wall-jumping physics, katana combo combat, projectile deflection, and smooth touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
