@@ -34,6 +34,8 @@ jobs:
         run: npm run build
         env:
           BASE_PATH: "/Neon-Stride/"
+          VITE_BASE_PATH: "/Neon-Stride/"
+         
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
